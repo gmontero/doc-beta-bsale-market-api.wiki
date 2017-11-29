@@ -1,6 +1,8 @@
 ## BsaleMarket API
+## Documentación Beta
 
 Esta API permite llamadas del tipo [REST] y utiliza [JSON] para el envío y recepción de información.
+Esta API no se encuentra aún publicada
 
 ## Convenciones utilizadas
 
